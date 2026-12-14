@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="282" viewBox="0 0 1000 282" role="img" aria-labelledby="title desc">
+<title id="title">Skills</title>
+<desc id="desc">AI &amp; ML: PyTorch, TensorFlow, LLMs (BERT, GPT), LangChain, NLP, OpenCV, Reinforcement Learning; Data: Databricks, PySpark, Snowflake, Apache Hive, Hadoop, Power BI, Tableau; Backend &amp; Cloud: FastAPI, Spring Boot, REST APIs, Docker, Kubernetes, AWS, Google Cloud; Languages &amp; Tools: Python, Java, SQL, JavaScript, HiveQL, React Native, UiPath, Git, Linux</desc>
+<style>.mono { font-family: 'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace; }</style>
+<rect width="1000" height="282" rx="16" fill="#f7f5ef"/>
+<text x="28" y="47.0" class="mono" font-size="12" letter-spacing=".08em" fill="#7f640f">AI &amp; ML</text>
+<rect x="204.0" y="28" width="81.5" height="30" rx="7" fill="#ffffff" stroke="#000000" stroke-opacity="0.20"/><text x="244.8" y="47.5" text-anchor="middle" class="mono" font-size="13" fill="#16181c">PyTorch</text>
+<rect x="293.5" y="28" width="105.3" height="30" rx="7" fill="#ffffff" stroke="#000000" stroke-opacity="0.20"/><text x="346.2" y="47.5" text-anchor="middle" class="mono" font-size="13" fill="#16181c">TensorFlow</text>
+<rect x="406.8" y="28" width="152.9" height="30" rx="7" fill="#ffffff" stroke="#000000" stroke-opacity="0.20"/><text x="483.2" y="47.5" text-anchor="middle" class="mono" font-size="13" fill="#16181c">LLMs (BERT, GPT)</text>
+<rect x="567.7" y="28" width="97.4" height="30" rx="7" fill="#ffffff" stroke="#000000" stroke-opacity="0.20"/><text x="616.4" y="47.5" text-anchor="middle" class="mono" font-size="13" fill="#16181c">LangChain</text>
+<rect x="673.1" y="28" width="49.8" height="30" rx="7" fill="#ffffff" stroke="#000000" stroke-opacity="0.20"/><text x="698.0" y="47.5" text-anchor="middle" class="mono" font-size="13" fill="#16181c">NLP</text>
+<rect x="730.9" y="28" width="73.6" height="30" rx="7" fill="#ffffff" stroke="#000000" stroke-opacity="0.20"/><text x="767.6" y="47.5" text-anchor="middle" class="mono" font-size="13" fill="#16181c">OpenCV</text>
+<rect x="204.0" y="66" width="200.5" height="30" rx="7" fill="#ffffff" stroke="#000000" stroke-opacity="0.20"/><text x="304.2" y="85.5" text-anchor="middle" class="mono" font-size="13" fill="#16181c">Reinforcement Learning</text>
+<text x="28" y="137.0" class="mono" font-size="12" letter-spacing=".08em" fill="#7f640f">DATA</text>
+<rect x="204.0" y="118" width="105.3" height="30" rx="7" fill="#ffffff" stroke="#000000" stroke-opacity="0.20"/><text x="256.6" y="137.5" text-anchor="middle" class="mono" font-size="13" fill="#16181c">Databricks</text>
+<rect x="317.3" y="118" width="81.5" height="30" rx="7" fill="#ffffff" stroke="#000000" stroke-opacity="0.20"/><text x="358.1" y="137.5" text-anchor="middle" class="mono" font-size="13" fill="#16181c">PySpark</text>
+<rect x="406.8" y="118" width="97.4" height="30" rx="7" fill="#ffffff" stroke="#000000" stroke-opacity="0.20"/><text x="455.5" y="137.5" text-anchor="middle" class="mono" font-size="13" fill="#16181c">Snowflake</text>
+<rect x="512.2" y="118" width="113.2" height="30" rx="7" fill="#ffffff" stroke="#000000" stroke-opacity="0.20"/><text x="568.8" y="137.5" text-anchor="middle" class="mono" font-size="13" fill="#16181c">Apache Hive</text>
+<rect x="633.4" y="118" width="73.6" height="30" rx="7" fill="#ffffff" stroke="#000000" stroke-opacity="0.20"/><text x="670.2" y="137.5" text-anchor="middle" class="mono" font-size="13" fill="#16181c">Hadoop</text>
+<rect x="715.0" y="118" width="89.4" height="30" rx="7" fill="#ffffff" stroke="#000000" stroke-opacity="0.20"/><text x="759.7" y="137.5" text-anchor="middle" class="mono" font-size="13" fill="#16181c">Power BI</text>
+<rect x="812.4" y="118" width="81.5" height="30" rx="7" fill="#ffffff" stroke="#000000" stroke-opacity="0.20"/><text x="853.2" y="137.5" text-anchor="middle" class="mono" font-size="13" fill="#16181c">Tableau</text>
+<text x="28" y="189.0" class="mono" font-size="12" letter-spacing=".08em" fill="#7f640f">BACKEND &amp; CLOUD</text>
+<rect x="204.0" y="170" width="81.5" height="30" rx="7" fill="#ffffff" stroke="#000000" stroke-opacity="0.20"/><text x="244.8" y="189.5" text-anchor="middle" class="mono" font-size="13" fill="#16181c">FastAPI</text>
+<rect x="293.5" y="170" width="113.2" height="30" rx="7" fill="#ffffff" stroke="#000000" stroke-opacity="0.20"/><text x="350.1" y="189.5" text-anchor="middle" class="mono" font-size="13" fill="#16181c">Spring Boot</text>
+<rect x="414.7" y="170" width="97.4" height="30" rx="7" fill="#ffffff" stroke="#000000" stroke-opacity="0.20"/><text x="463.4" y="189.5" text-anchor="middle" class="mono" font-size="13" fill="#16181c">REST APIs</text>
+<rect x="520.1" y="170" width="73.6" height="30" rx="7" fill="#ffffff" stroke="#000000" stroke-opacity="0.20"/><text x="556.9" y="189.5" text-anchor="middle" class="mono" font-size="13" fill="#16181c">Docker</text>
+<rect x="601.7" y="170" width="105.3" height="30" rx="7" fill="#ffffff" stroke="#000000" stroke-opacity="0.20"/><text x="654.3" y="189.5" text-anchor="middle" class="mono" font-size="13" fill="#16181c">Kubernetes</text>
+<rect x="715.0" y="170" width="49.8" height="30" rx="7" fill="#ffffff" stroke="#000000" stroke-opacity="0.20"/><text x="739.9" y="189.5" text-anchor="middle" class="mono" font-size="13" fill="#16181c">AWS</text>
+<rect x="772.8" y="170" width="121.2" height="30" rx="7" fill="#ffffff" stroke="#000000" stroke-opacity="0.20"/><text x="833.4" y="189.5" text-anchor="middle" class="mono" font-size="13" fill="#16181c">Google Cloud</text>
+<text x="28" y="241.0" class="mono" font-size="12" letter-spacing=".08em" fill="#7f640f">LANGUAGES &amp; TOOLS</text>
+<rect x="204.0" y="222" width="73.6" height="30" rx="7" fill="#ffffff" stroke="#000000" stroke-opacity="0.20"/><text x="240.8" y="241.5" text-anchor="middle" class="mono" font-size="13" fill="#16181c">Python</text>
+<rect x="285.6" y="222" width="57.7" height="30" rx="7" fill="#ffffff" stroke="#000000" stroke-opacity="0.20"/><text x="314.4" y="241.5" text-anchor="middle" class="mono" font-size="13" fill="#16181c">Java</text>
+<rect x="351.3" y="222" width="49.8" height="30" rx="7" fill="#ffffff" stroke="#000000" stroke-opacity="0.20"/><text x="376.2" y="241.5" text-anchor="middle" class="mono" font-size="13" fill="#16181c">SQL</text>
+<rect x="409.1" y="222" width="105.3" height="30" rx="7" fill="#ffffff" stroke="#000000" stroke-opacity="0.20"/><text x="461.7" y="241.5" text-anchor="middle" class="mono" font-size="13" fill="#16181c">JavaScript</text>
+<rect x="522.4" y="222" width="73.6" height="30" rx="7" fill="#ffffff" stroke="#000000" stroke-opacity="0.20"/><text x="559.2" y="241.5" text-anchor="middle" class="mono" font-size="13" fill="#16181c">HiveQL</text>
+<rect x="604.0" y="222" width="121.2" height="30" rx="7" fill="#ffffff" stroke="#000000" stroke-opacity="0.20"/><text x="664.6" y="241.5" text-anchor="middle" class="mono" font-size="13" fill="#16181c">React Native</text>
+<rect x="733.1" y="222" width="73.6" height="30" rx="7" fill="#ffffff" stroke="#000000" stroke-opacity="0.20"/><text x="769.9" y="241.5" text-anchor="middle" class="mono" font-size="13" fill="#16181c">UiPath</text>
+<rect x="814.7" y="222" width="49.8" height="30" rx="7" fill="#ffffff" stroke="#000000" stroke-opacity="0.20"/><text x="839.6" y="241.5" text-anchor="middle" class="mono" font-size="13" fill="#16181c">Git</text>
+<rect x="872.5" y="222" width="65.7" height="30" rx="7" fill="#ffffff" stroke="#000000" stroke-opacity="0.20"/><text x="905.3" y="241.5" text-anchor="middle" class="mono" font-size="13" fill="#16181c">Linux</text>
+</svg>
