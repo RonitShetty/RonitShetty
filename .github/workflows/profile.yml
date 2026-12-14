@@ -33,7 +33,7 @@ jobs:
     env:
       PROFILE_USER: ${{ github.repository_owner }}
       # Comma-separated languages to leave out of the languages card, e.g. "Jupyter Notebook".
-      PROFILE_HIDE_LANGUAGES: ""
+      PROFILE_HIDE_LANGUAGES: "Jupyter Notebook"
     steps:
       - name: Check out main
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
