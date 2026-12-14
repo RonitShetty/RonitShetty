@@ -1,104 +1,125 @@
-# 💫 About Me: Ronit Shetty
+<a href="https://ronitshetty.github.io/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RonitShetty/RonitShetty/main/assets/header-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/RonitShetty/RonitShetty/main/assets/header-light.svg">
+    <img alt="Ronit Shetty, AI Engineer. A terminal boots with loading models, mounting guardrails and streaming lakehouse pipelines." src="https://raw.githubusercontent.com/RonitShetty/RonitShetty/main/assets/header-dark.svg" width="100%">
+  </picture>
+</a>
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=220&section=header&text=Ronit%20Shetty&fontSize=80&fontAlignY=35&desc=Computer%20Engineer&descAlignY=60&descAlign=50" alt="Ronit Shetty Header"/>
-</div>
+<p align="center">
+  <a href="https://ronitshetty.github.io/"><b>Portfolio</b></a> ·
+  <a href="https://www.linkedin.com/in/ronit-shetty-343143264"><b>LinkedIn</b></a> ·
+  <a href="mailto:ronit.shetty123456789@gmail.com"><b>Email</b></a> ·
+  <a href="https://doi.org/10.1109/AIEI69164.2026.11497133"><b>IEEE paper</b></a>
+</p>
 
-<br>
-<div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=29B5E8&background=232F3E00&center=true&vCenter=true&width=435&lines=Data+Science+%26+AI+Enthusiast;Building+Scalable+Microservices;Exploring+Generative+AI;Engineering+Student+%40+NMIMS" alt="Typing SVG" />
-  </a>
-</div>
+I'm an AI engineer and Computer Engineering student at NMIMS (MPSTME) who builds complete AI systems, from the big data pipelines that process information to the models and the apps people use. My focus is LLM security, reinforcement learning and data engineering on Databricks and Snowflake.
 
-### 👋 Who am I?
+### Now
 
-I am a **Computer Engineering Student (B.Tech)** at **NMIMS University** (CGPA: 3.69/4) with a strong foundation in building scalable systems. My expertise ranges from **Microservices Architecture** using Spring Boot to **Machine Learning** pipelines and **Reinforcement Learning** models.
+- **Research:** PromptFence, my co-authored paper on defending healthcare LLMs against prompt injection, is published in the IEEE AIEI 2026 proceedings.
+- **Building:** Lakehouse and warehouse pipelines on Databricks and Snowflake that feed BI dashboards.
+- **Learning:** Cloud architecting and generative AI.
 
-I actively participate in hackathons (like **Walmart Sparkathon 2025**) and enjoy solving complex problems involving data analytics, security, and automation.
+### Featured work
 
-- 🔭 **Currently working on:** **Optimizing projects**.
-- 🌱 **Currently learning:** Advanced **Cloud Architecting** & **Generative AI**.
-- 🏆 **Achievements:** Walmart Sparkathon 2025 Participant, AWS Academy Graduate.
-- ⚽ **Interests:** Football (FSI Team), Basketball, and Community Service (Afroz Shah Foundation).
-
----
-
-## 🛠 Featured Projects
-
-| Project | Description | Tech Stack |
+| Project | What it does | Built with |
 | :--- | :--- | :--- |
-| **🛡️ CitizenSafe** | **AI-Powered Crime Management Framework.** Created a synthetic dataset of **20,000 rows** of crime incidents in Mumbai to train predictive models for hotspot analysis and resource allocation. | ![Python](https://img.shields.io/badge/-Python-black?style=flat&logo=python) ![ML](https://img.shields.io/badge/-Machine%20Learning-blue?style=flat) ![Data](https://img.shields.io/badge/-Data%20Analytics-green?style=flat) |
-| **📈 Price Optimization** | **Dynamic Pricing System.** Integrating ML forecasting with **Reinforcement Learning (DQN, DDPG, PPO)** using Walmart sales data. Deployed agents in a custom Gym environment to simulate market behavior. | ![Python](https://img.shields.io/badge/-Python-black?style=flat&logo=python) ![RL](https://img.shields.io/badge/-Reinforcement%20Learning-red?style=flat) ![Gym](https://img.shields.io/badge/-OpenAI%20Gym-white?style=flat) |
-| **✈️ Trip Planner** | **Microservices Travel Platform.** Engineered User, Itinerary, and Booking services. Integrated **Spring Cloud Gateway**, **Eureka Server**, and secured endpoints with **JWT**. Containerized with Docker & K8s. | ![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/-Spring%20Boot-6DB33F?style=flat&logo=springboot&logoColor=white) ![K8s](https://img.shields.io/badge/-Kubernetes-326ce5?style=flat&logo=kubernetes&logoColor=white) |
-| **🛡️ PromptFence** | **LLM Security Framework.** Developed a system to detect and mitigate **Prompt Injection attacks** on Large Language Models using NLP techniques to sanitize user inputs. | ![NLP](https://img.shields.io/badge/-NLP-blue?style=flat) ![Security](https://img.shields.io/badge/-LLM%20Security-orange?style=flat) ![Python](https://img.shields.io/badge/-Python-black?style=flat&logo=python) |
-| **🍎 NutriTrack** | **Android Fitness App.** Features AI-powered food scanning for nutritional analysis, BMI tracking, and step counting. Built with Firebase authentication. | ![Android](https://img.shields.io/badge/-Android-3DDC84?style=flat&logo=android&logoColor=white) ![Firebase](https://img.shields.io/badge/-Firebase-FFCA28?style=flat&logo=firebase&logoColor=black) |
-
----
-
-## 💻 Technical Skills
-
-### Languages & Core
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![SQL](https://img.shields.io/badge/sql-003B57?style=for-the-badge&logo=mysql&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)
-
-### Frameworks & Cloud
-![Spring Boot](https://img.shields.io/badge/spring%20boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-
-### Data, ML & Tools
-![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=Tableau&logoColor=white) ![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white) ![UiPath](https://img.shields.io/badge/UiPath-FA4616?style=for-the-badge&logo=uipath&logoColor=white)
-
----
+| [**CitizenSafe**](https://github.com/RonitShetty/citizensafe-app) | Proactive policing framework with spatiotemporal crime prediction, voice sentiment analysis for emergency calls and fake report detection, in a React Native app. | Python, TensorFlow, BERT, GCP, React Native |
+| [**PromptFence**](https://github.com/RonitShetty/PromptFence) | Semantic guardrail for healthcare LLMs that detects prompt injection with contrastive fine-tuning on BERT embeddings, at 92% accuracy. | Python, BERT, contrastive learning |
+| **Dynamic Pricing Engine** | Retail pricing that pairs CatBoost demand forecasting with reinforcement learning agents (DQN, DDPG) in a custom Gym environment, trained on Walmart sales data. | Python, CatBoost, DQN, DDPG |
 
 <details>
-  <summary><b>📚 Click to view relevant Coursework & Subjects</b></summary>
-  <br />
-  <ul>
-    <li><b>Data Science:</b> Machine Learning, Deep Learning, Natural Language Processing, Big Data Analytics</li>
-    <li><b>Core CS:</b> Data Structures & Algorithms, Operating Systems, DBMS, Computer Networks</li>
-    <li><b>Mathematics:</b> Linear Algebra, Probability & Statistics, Calculus</li>
-    <li><b>Electives:</b> Cloud Computing, RPA (UiPath), Reinforcement Learning</li>
-  </ul>
+  <summary><b>More builds</b></summary>
+  <br>
+
+- [**Instacart Lakehouse**](https://github.com/RonitShetty/Instacart-Databricks-Analytics) · Medallion pipeline over 3M+ orders on Databricks, ending in K-Means customer segments and a Power BI dashboard.
+- [**Gemini Data Analyst**](https://github.com/RonitShetty/gemini-data-analyst) · Ask questions about a CSV or Excel file in plain English; a LangChain agent on Gemini answers with Plotly charts.
+- [**SmartCity Transport Warehouse**](https://github.com/RonitShetty/SmartTransport) · Snowflake warehouse for city buses with stored procedures, role-based access, audit logging and a Streamlit dashboard.
+- [**EnviroTech Sensor API**](https://github.com/RonitShetty/envirotech-sensor-api) · FastAPI service for factory sensor data with Pydantic validation and health analytics.
+- [**Automobile Data Pipeline**](https://github.com/RonitShetty/Databricks-Spark-Automobile) · SQL-only Medallion pipeline on Databricks with Unity Catalog governance, serving Power BI.
+- [**Supply Chain Big Data**](https://github.com/RonitShetty/Supply-Chain-Hive) · Apache Hive analysis of the DataCo dataset to optimise logistics and detect shipping fraud.
+- [**Travel Microservices**](https://github.com/RonitShetty/MA_PROJ) · Spring Boot services for users, itineraries and bookings behind Spring Cloud Gateway and Eureka, secured with JWT and deployed on Docker and Kubernetes.
+- **NutriTrack** · Android fitness app with Firebase sign-in, BMI tracking, step counting and AI food scanning.
+
 </details>
 
----
+### Research
 
-## 📜 Certifications
+**PromptFence: A Semantic Guardrail for Healthcare AI to Defend Against Prompt Injection Attacks**<br>
+IEEE International Conference on AI Engineering and Innovations (AIEI 2026), NIT Jamshedpur · co-author · [doi.org/10.1109/AIEI69164.2026.11497133](https://doi.org/10.1109/AIEI69164.2026.11497133)
 
-* **GenAI Powered Data Analytics Job Simulation** - Tata & Forage
-* **AWS Academy Graduate** - Cloud Architecting
-* **UiPath Academy** - Automation Developer Associate
-* **Basics in ML** - UniAthena & Cambridge International Qualifications
-* **Tableau & Power BI** - upGrad & UniAthena
+### Recently shipped
 
----
+<!-- This list is rewritten daily by .github/workflows/profile.yml. Edits between the markers are replaced. -->
+<!-- RECENT:START -->
+- [**Databricks-Spark-Automobile**](https://github.com/RonitShetty/Databricks-Spark-Automobile) · SQL-only Medallion pipeline on Databricks with Unity Catalog governance
+- [**SmartTransport**](https://github.com/RonitShetty/SmartTransport) · Snowflake data warehouse for city buses
+- [**envirotech-sensor-api**](https://github.com/RonitShetty/envirotech-sensor-api) · REST API for factory sensor data
+- [**gemini-data-analyst**](https://github.com/RonitShetty/gemini-data-analyst) · Ask questions about a CSV or Excel file in plain English
+- [**Instacart-Databricks-Analytics**](https://github.com/RonitShetty/Instacart-Databricks-Analytics) · Medallion pipeline over Instacart orders on Databricks
+<!-- RECENT:END -->
 
-## 📊 Coding Activity
-![Stats](https://github-readme-stats-sigma-five.vercel.app/api?username=RonitShetty&theme=radical&show_icons=true)
-![Languages](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=RonitShetty&theme=radical&layout=compact)
-<br>
+### Skills
 
-<div align="center">
-  <img src="https://nirzak-streak-stats.vercel.app/?user=RonitShetty&theme=radical&hide_border=false" alt="streak graph" />
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RonitShetty/RonitShetty/main/assets/skills-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/RonitShetty/RonitShetty/main/assets/skills-light.svg">
+  <img alt="Skills. AI and ML: PyTorch, TensorFlow, LLMs (BERT, GPT), LangChain, NLP, OpenCV, reinforcement learning. Data: Databricks, PySpark, Snowflake, Apache Hive, Hadoop, Power BI, Tableau. Backend and cloud: FastAPI, Spring Boot, REST APIs, Docker, Kubernetes, AWS, Google Cloud. Languages and tools: Python, Java, SQL, JavaScript, HiveQL, React Native, UiPath, Git, Linux." src="https://raw.githubusercontent.com/RonitShetty/RonitShetty/main/assets/skills-dark.svg" width="100%">
+</picture>
 
-<br>
+### Activity
 
----
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RonitShetty/RonitShetty/output/activity-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/RonitShetty/RonitShetty/output/activity-light.svg">
+    <img alt="GitHub activity: contributions and commits in the last 12 months, pull requests, issues, stars and public repositories." src="https://raw.githubusercontent.com/RonitShetty/RonitShetty/output/activity-dark.svg" width="49%">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RonitShetty/RonitShetty/output/languages-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/RonitShetty/RonitShetty/output/languages-light.svg">
+    <img alt="Most used languages across public repositories, by share of code." src="https://raw.githubusercontent.com/RonitShetty/RonitShetty/output/languages-dark.svg" width="49%">
+  </picture>
+</p>
 
-## 🌐 Connect with Me
-<div align="center">
-  <a href="https://www.linkedin.com/in/ronit-shetty-343143264">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
-  </a>
-  <a href="mailto:ronit.shetty123456789@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://ronitshetty.github.io/">
-    <img src="https://img.shields.io/badge/Website-Visit%20Portfolio-FF5722?style=for-the-badge&logo=dribbble&logoColor=white" />
-  </a>
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RonitShetty/RonitShetty/output/snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/RonitShetty/RonitShetty/output/snake-light.svg">
+  <img alt="A snake moves across the contribution graph of the last year, eating each day with contributions." src="https://raw.githubusercontent.com/RonitShetty/RonitShetty/output/snake-dark.svg" width="100%">
+</picture>
 
-<div align="center">
+<details>
+  <summary><b>3D contribution calendar</b></summary>
   <br>
-  <img src="https://komarev.com/ghpvc/?username=RonitShetty&label=Profile%20Views&color=0e75b6&style=flat" alt="RonitShetty" />
-</div>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RonitShetty/RonitShetty/output/contrib-3d-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/RonitShetty/RonitShetty/output/contrib-3d-light.svg">
+    <img alt="The last year of contributions drawn as a 3D calendar, with a breakdown by contribution type and language." src="https://raw.githubusercontent.com/RonitShetty/RonitShetty/output/contrib-3d-dark.svg" width="100%">
+  </picture>
+</details>
+
+<details>
+  <summary><b>Education, coursework and certifications</b></summary>
+  <br>
+
+**B.Tech Integrated, Computer Engineering** · MPSTME, NMIMS University (2020 to present) · CGPA 3.69 / 4
+
+- **Data science:** machine learning, deep learning, natural language processing, big data analytics
+- **Core CS:** data structures and algorithms, operating systems, DBMS, computer networks
+- **Mathematics:** linear algebra, probability and statistics, calculus
+- **Electives:** cloud computing, RPA (UiPath), reinforcement learning
+
+**Certifications**
+
+- GenAI Powered Data Analytics Job Simulation · Tata and Forage
+- AWS Academy Graduate · Cloud Architecting
+- UiPath Academy · Automation Developer Associate
+- Basics in ML · UniAthena and Cambridge International Qualifications
+- Tableau and Power BI · upGrad and UniAthena
+
+**Also** · Walmart Sparkathon 2025 participant · football (FSI team), basketball and community service with the Afroz Shah Foundation
+
+</details>
+
+<sub>The activity cards, snake and 3D calendar are drawn every day by this repository's own workflow from public GitHub data.</sub>

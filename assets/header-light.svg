@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-labelledby="title desc">
+<title id="title">Ronit Shetty, AI Engineer</title>
+<desc id="desc">A terminal boots with the lines loading models, mounting guardrails, streaming lakehouse pipelines, then the name Ronit Shetty appears with the role AI Engineer.</desc>
+<style>.mono { font-family: 'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace; } .sans { font-family: 'Space Grotesk','Segoe UI',Inter,system-ui,-apple-system,Helvetica,Arial,sans-serif; } .cursor { animation: blink 1.05s steps(2, start) 2.90s infinite; } @keyframes blink { to { visibility: hidden; } } .rise { animation: rise .7s ease-out var(--t) both; } @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } } .grow { transform-box: fill-box; transform-origin: left center; animation: grow .9s ease-out var(--t) both; } @keyframes grow { from { transform: scaleX(0); } to { transform: scaleX(1); } } .pulse { animation: pulse 2.4s ease-in-out 3.70s infinite; } @keyframes pulse { 50% { opacity: .35; } } @media (prefers-reduced-motion: reduce) { .cover, .cursor, .rise, .grow, .pulse { animation: none !important; } } .c0 { animation: type0 0.45s steps(19, end) 0.35s both; } @keyframes type0 { from { transform: translateX(0); } to { transform: translateX(184px); } } .c1 { animation: type1 0.45s steps(21, end) 0.90s both; } @keyframes type1 { from { transform: translateX(0); } to { transform: translateX(202px); } } .c2 { animation: type2 0.45s steps(26, end) 1.45s both; } @keyframes type2 { from { transform: translateX(0); } to { transform: translateX(248px); } } .c3 { animation: type3 0.45s steps(36, end) 2.00s both; } @keyframes type3 { from { transform: translateX(0); } to { transform: translateX(339px); } }</style>
+<defs>
+<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#000000" stroke-opacity="0.060"/></pattern>
+<clipPath id="panel"><rect x="38" y="42" width="456" height="216" rx="10"/></clipPath>
+</defs>
+<rect width="1000" height="300" rx="16" fill="#f7f5ef"/>
+<rect width="1000" height="300" rx="16" fill="url(#grid)"/>
+<rect x="36" y="40" width="460" height="220" rx="12" fill="#ffffff" stroke="#000000" stroke-opacity="0.20"/>
+<circle cx="58" cy="60" r="4.5" fill="#66645e" fill-opacity=".8"/>
+<circle cx="74" cy="60" r="4.5" fill="#66645e" fill-opacity=".8"/>
+<circle cx="90" cy="60" r="4.5" fill="#7f640f" fill-opacity=".8"/>
+<text x="476" y="64" text-anchor="end" class="mono" font-size="12" fill="#66645e">~/ronit</text>
+<text x="60" y="106" class="mono" font-size="15" xml:space="preserve"><tspan fill="#7f640f">$</tspan><tspan fill="#4f4d48"> boot ronit.shetty</tspan></text>
+<text x="60" y="136" class="mono" font-size="15" xml:space="preserve"><tspan fill="#7f640f">[ ok ]</tspan><tspan fill="#16181c"> loading models</tspan></text>
+<text x="60" y="166" class="mono" font-size="15" xml:space="preserve"><tspan fill="#7f640f">[ ok ]</tspan><tspan fill="#16181c"> mounting guardrails</tspan></text>
+<text x="60" y="196" class="mono" font-size="15" xml:space="preserve"><tspan fill="#7f640f">[ ok ]</tspan><tspan fill="#16181c"> streaming lakehouse pipelines</tspan></text>
+<text x="60" y="226" class="mono rise" font-size="15" fill="#4f4d48" style="--t:2.60s">ready</text>
+<rect class="cursor" x="115" y="213" width="9" height="17" fill="#7f640f"/>
+<g clip-path="url(#panel)"><rect class="cover c0" x="58" y="88" width="184" height="25" fill="#ffffff" transform="translate(184 0)"/><rect class="cover c1" x="58" y="118" width="202" height="25" fill="#ffffff" transform="translate(202 0)"/><rect class="cover c2" x="58" y="148" width="248" height="25" fill="#ffffff" transform="translate(248 0)"/><rect class="cover c3" x="58" y="178" width="339" height="25" fill="#ffffff" transform="translate(339 0)"/></g>
+<path d="M528 76V58H546 M948 58H966V76 M966 244V262H948 M546 262H528V244" fill="none" stroke="#7f640f" stroke-width="2" stroke-linecap="round" class="rise" style="--t:2.70s"/>
+<g class="rise" style="--t:2.90s">
+<text x="556" y="128" class="sans" font-size="52" font-weight="700" fill="#16181c">Ronit Shetty<tspan fill="#7f640f">.</tspan></text>
+</g>
+<rect class="grow" x="558" y="146" width="120" height="3" rx="1.5" fill="#7f640f" style="--t:3.15s"/>
+<g class="rise" style="--t:3.20s">
+<text x="556" y="182" class="mono" font-size="20" font-weight="500" fill="#7f640f">AI Engineer</text>
+<text x="556" y="212" class="sans" font-size="15" fill="#4f4d48">LLM security · reinforcement learning · data engineering</text>
+<rect x="556" y="228" width="249" height="26" rx="13" fill="#ffffff" stroke="#7f640f" stroke-opacity=".45"/>
+<circle class="pulse" cx="572" cy="241" r="4" fill="#7f640f"/>
+<text x="586" y="245.5" class="mono" font-size="12" fill="#16181c">Open to AI engineering roles</text>
+</g>
+</svg>

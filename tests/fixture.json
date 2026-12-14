@@ -1,0 +1,203 @@
+[
+  {
+    "user": {
+      "login": "RonitShetty",
+      "pullRequests": {
+        "totalCount": 4
+      },
+      "issues": {
+        "totalCount": 2
+      },
+      "contributionsCollection": {
+        "totalCommitContributions": 180,
+        "contributionCalendar": {
+          "totalContributions": 227
+        }
+      },
+      "repositories": {
+        "totalCount": 8,
+        "pageInfo": {
+          "hasNextPage": false,
+          "endCursor": null
+        },
+        "nodes": [
+          {
+            "name": "ronitshetty.github.io",
+            "description": "Personal portfolio site",
+            "isArchived": false,
+            "pushedAt": "2026-12-14T08:10:00Z",
+            "stargazerCount": 1,
+            "primaryLanguage": {
+              "name": "HTML"
+            },
+            "languages": {
+              "edges": [
+                {
+                  "size": 42000,
+                  "node": {
+                    "name": "HTML"
+                  }
+                },
+                {
+                  "size": 22000,
+                  "node": {
+                    "name": "CSS"
+                  }
+                },
+                {
+                  "size": 18000,
+                  "node": {
+                    "name": "JavaScript"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "name": "RonitShetty",
+            "description": "Profile README",
+            "isArchived": false,
+            "pushedAt": "2026-12-14T07:00:00Z",
+            "stargazerCount": 0,
+            "primaryLanguage": null,
+            "languages": {
+              "edges": []
+            }
+          },
+          {
+            "name": "Databricks-Spark-Automobile",
+            "description": "SQL-only Medallion pipeline on Databricks with Unity Catalog",
+            "isArchived": false,
+            "pushedAt": "2026-11-20T10:00:00Z",
+            "stargazerCount": 0,
+            "primaryLanguage": {
+              "name": "Python"
+            },
+            "languages": {
+              "edges": [
+                {
+                  "size": 30000,
+                  "node": {
+                    "name": "Python"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "name": "SmartTransport",
+            "description": "Snowflake data warehouse for city buses | with <b>audit</b> logging",
+            "isArchived": false,
+            "pushedAt": "2026-11-02T10:00:00Z",
+            "stargazerCount": 1,
+            "primaryLanguage": {
+              "name": "Python"
+            },
+            "languages": {
+              "edges": [
+                {
+                  "size": 25000,
+                  "node": {
+                    "name": "Python"
+                  }
+                },
+                {
+                  "size": 9000,
+                  "node": {
+                    "name": "SQL"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "name": "envirotech-sensor-api",
+            "description": "REST API for factory sensor data",
+            "isArchived": false,
+            "pushedAt": "2026-10-15T10:00:00Z",
+            "stargazerCount": 0,
+            "primaryLanguage": {
+              "name": "Python"
+            },
+            "languages": {
+              "edges": [
+                {
+                  "size": 15000,
+                  "node": {
+                    "name": "Python"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "name": "gemini-data-analyst",
+            "description": "Ask questions about a CSV in plain English",
+            "isArchived": false,
+            "pushedAt": "2026-09-01T10:00:00Z",
+            "stargazerCount": 2,
+            "primaryLanguage": {
+              "name": "Python"
+            },
+            "languages": {
+              "edges": [
+                {
+                  "size": 12000,
+                  "node": {
+                    "name": "Python"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "name": "old-archived",
+            "description": "Archived thing",
+            "isArchived": true,
+            "pushedAt": "2026-12-01T10:00:00Z",
+            "stargazerCount": 0,
+            "primaryLanguage": {
+              "name": "Java"
+            },
+            "languages": {
+              "edges": [
+                {
+                  "size": 80000,
+                  "node": {
+                    "name": "Java"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "name": "PromptFence",
+            "description": "Semantic guardrail for healthcare LLMs",
+            "isArchived": false,
+            "pushedAt": "2026-03-01T10:00:00Z",
+            "stargazerCount": 3,
+            "primaryLanguage": {
+              "name": "Jupyter Notebook"
+            },
+            "languages": {
+              "edges": [
+                {
+                  "size": 300000,
+                  "node": {
+                    "name": "Jupyter Notebook"
+                  }
+                },
+                {
+                  "size": 8000,
+                  "node": {
+                    "name": "Python"
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  }
+]
