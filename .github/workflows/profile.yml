@@ -1,0 +1,122 @@
+name: Profile
+
+# Draws the activity cards, contribution snake and 3D calendar, publishes them
+# to the `output` branch, and refreshes the README's "Recently shipped" list.
+# Only GitHub's built-in token is used; no other secret is needed.
+
+on:
+  schedule:
+    - cron: "23 1 * * *" # daily at 01:23 UTC (06:53 IST), off the hour to avoid queue spikes
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/profile.yml"
+      - ".github/contrib-3d.json"
+      - "scripts/**"
+
+permissions: {}
+
+concurrency:
+  group: profile
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: Build and publish
+    # Never run in forks, and only publish from main.
+    if: github.repository == 'RonitShetty/RonitShetty' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: write # push the output branch and the README list
+    env:
+      PROFILE_USER: ${{ github.repository_owner }}
+      # Comma-separated languages to leave out of the languages card, e.g. "Jupyter Notebook".
+      PROFILE_HIDE_LANGUAGES: ""
+    steps:
+      - name: Check out main
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Draw activity and language cards
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 scripts/profile_data.py cards --out dist
+
+      - name: Draw contribution snake
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake-dark.svg?palette=github-dark&color_snake=#f2efe8&color_dots=#16181c,#4a3d14,#7a6420,#a8892a,#D4AF37
+            dist/snake-light.svg?palette=github-light&color_snake=#16181c&color_dots=#ebe8e0,#ead9a0,#d6b95a,#b08f2a,#7f640f
+
+      - name: Draw 3D contribution calendar
+        uses: yoshi389111/github-profile-3d-contrib@7d95e7d4cdc028dd1e1cbd957d65f35efb12ae39 # v0.9.3
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          USERNAME: ${{ github.repository_owner }}
+          SETTING_JSON: .github/contrib-3d.json
+
+      - name: Collect and check images
+        run: |
+          set -euo pipefail
+          mv profile-3d-contrib/contrib-3d-dark.svg profile-3d-contrib/contrib-3d-light.svg dist/
+          python3 scripts/check_outputs.py dist
+
+      - name: Update Recently shipped list
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 scripts/profile_data.py readme --file README.md
+
+      - name: Publish images to the output branch
+        env:
+          PUSH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          basic="$(printf 'x-access-token:%s' "$PUSH_TOKEN" | base64 -w0)"
+          echo "::add-mask::${basic}"
+          auth="AUTHORIZATION: basic ${basic}"
+          remote="https://github.com/${GITHUB_REPOSITORY}.git"
+          out="${RUNNER_TEMP}/output"
+
+          git init -q -b output "$out"
+          cp dist/*.svg "$out/"
+          printf '%s\n' \
+            "# Generated profile images" \
+            "" \
+            "Rebuilt daily by .github/workflows/profile.yml on main. Do not edit; every run replaces this branch." \
+            > "$out/README.md"
+          git -C "$out" add -A
+          git -C "$out" -c user.name="github-actions[bot]" \
+            -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -q -m "Update profile images"
+
+          # Skip the push when nothing changed, so the branch isn't rewritten for no reason.
+          if git -C "$out" -c http.extraheader="$auth" fetch -q --depth=1 "$remote" refs/heads/output 2>/dev/null \
+            && [ "$(git -C "$out" rev-parse 'FETCH_HEAD^{tree}')" = "$(git -C "$out" rev-parse 'HEAD^{tree}')" ]; then
+            echo "Images unchanged."
+          else
+            git -C "$out" -c http.extraheader="$auth" push -q --force "$remote" HEAD:refs/heads/output
+            echo "Images published."
+          fi
+
+      - name: Commit the README list
+        env:
+          PUSH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          if git diff --quiet -- README.md; then
+            echo "README unchanged."
+            exit 0
+          fi
+          basic="$(printf 'x-access-token:%s' "$PUSH_TOKEN" | base64 -w0)"
+          echo "::add-mask::${basic}"
+          git add README.md
+          git -c user.name="github-actions[bot]" \
+            -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -q -m "Update recently shipped list"
+          git -c http.extraheader="AUTHORIZATION: basic ${basic}" push -q origin HEAD:refs/heads/main
+          echo "README updated."
