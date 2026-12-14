@@ -53,11 +53,11 @@ IEEE International Conference on AI Engineering and Innovations (AIEI 2026), NIT
 
 <!-- This list is rewritten daily by .github/workflows/profile.yml. Edits between the markers are replaced. -->
 <!-- RECENT:START -->
-- [**Databricks-Spark-Automobile**](https://github.com/RonitShetty/Databricks-Spark-Automobile) · SQL-only Medallion pipeline on Databricks with Unity Catalog governance
-- [**SmartTransport**](https://github.com/RonitShetty/SmartTransport) · Snowflake data warehouse for city buses
-- [**envirotech-sensor-api**](https://github.com/RonitShetty/envirotech-sensor-api) · REST API for factory sensor data
-- [**gemini-data-analyst**](https://github.com/RonitShetty/gemini-data-analyst) · Ask questions about a CSV or Excel file in plain English
-- [**Instacart-Databricks-Analytics**](https://github.com/RonitShetty/Instacart-Databricks-Analytics) · Medallion pipeline over Instacart orders on Databricks
+- [**ronitshetty.github.io**](https://github.com/RonitShetty/ronitshetty.github.io) · HTML · Dec 2026
+- [**Udemy-Machine-Learning-A-Z**](https://github.com/RonitShetty/Udemy-Machine-Learning-A-Z) · Jupyter Notebook · All notebooks, codes and relevant files for the course. · May 2026
+- [**envirotech-sensor-api**](https://github.com/RonitShetty/envirotech-sensor-api) · Python · A fully functional REST API built with FastAPI to manage and analyze industrial sensor data, utilizing in-mem… · Apr 2026
+- [**OpenAI\_agent\_SDK**](https://github.com/RonitShetty/OpenAI_agent_SDK) · Jupyter Notebook · Mar 2026
+- [**Instacart-Databricks-Analytics**](https://github.com/RonitShetty/Instacart-Databricks-Analytics) · Jupyter Notebook · End-to-end Data Lakehouse built on Databricks using the Medallion Architecture. Features raw data ingestion,… · Feb 2026
 <!-- RECENT:END -->
 
 ### Skills
