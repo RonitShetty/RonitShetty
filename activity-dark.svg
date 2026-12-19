@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="220" viewBox="0 0 495 220" role="img" aria-labelledby="title desc">
+<title id="title">GitHub activity</title>
+<desc id="desc">Contributions, last 12 months: 111; Commits, last 12 months: 81; Pull requests: 6; Issues: 0; Stars earned: 12; Public repositories: 33</desc>
+<style>.mono { font-family: 'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace; } .sans { font-family: 'Space Grotesk','Segoe UI',Inter,system-ui,-apple-system,Helvetica,Arial,sans-serif; }</style>
+<rect x=".5" y=".5" width="494" height="219" rx="14" fill="#08090b" stroke="#ffffff" stroke-opacity="0.12"/>
+<text x="24" y="38" class="mono" font-size="12" letter-spacing=".08em" fill="#D4AF37">GITHUB ACTIVITY</text>
+<rect x="24" y="48" width="36" height="2" rx="1" fill="#D4AF37"/>
+<text x="24" y="82" class="sans" font-size="14" fill="#a7a49c">Contributions, last 12 months</text><text x="471" y="82" text-anchor="end" class="mono" font-size="14" font-weight="600" fill="#f2efe8">111</text>
+<text x="24" y="106" class="sans" font-size="14" fill="#a7a49c">Commits, last 12 months</text><text x="471" y="106" text-anchor="end" class="mono" font-size="14" font-weight="600" fill="#f2efe8">81</text>
+<text x="24" y="130" class="sans" font-size="14" fill="#a7a49c">Pull requests</text><text x="471" y="130" text-anchor="end" class="mono" font-size="14" font-weight="600" fill="#f2efe8">6</text>
+<text x="24" y="154" class="sans" font-size="14" fill="#a7a49c">Issues</text><text x="471" y="154" text-anchor="end" class="mono" font-size="14" font-weight="600" fill="#f2efe8">0</text>
+<text x="24" y="178" class="sans" font-size="14" fill="#a7a49c">Stars earned</text><text x="471" y="178" text-anchor="end" class="mono" font-size="14" font-weight="600" fill="#f2efe8">12</text>
+<text x="24" y="202" class="sans" font-size="14" fill="#a7a49c">Public repositories</text><text x="471" y="202" text-anchor="end" class="mono" font-size="14" font-weight="600" fill="#f2efe8">33</text>
+</svg>
